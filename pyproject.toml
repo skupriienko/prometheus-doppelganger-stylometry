@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prometheus-doppelganger-stylometry"
+version = "0.1.0"
+description = "OSS Apache-2.0 Digital Doppelganger Authorial Stylometry & AI-Slop Verifier, Prometheus 2nd/3rd-Order Consequence Foresight Tree Builder, and Shoshin Corporate-Jargon Purifier."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = []
+authors = [
+    { name = "TOKQOR Systems" }
+]
+keywords = ["stylometry", "authorship", "foresight", "jargon-filter", "nlp", "mcp"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+prometheus-doppelganger-stylometry = "prometheus_doppelganger_stylometry.cli:main"
+prometheus-doppelganger-stylometry-mcp = "prometheus_doppelganger_stylometry.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
