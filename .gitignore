@@ -11,3 +11,11 @@ build/
 venv/
 *.bak
 *.tmp
+
+# Standardized Python / Rust / Test ignores
+.hypothesis/
+target/
+rust/target/
+.coverage
+*.so
+.env
