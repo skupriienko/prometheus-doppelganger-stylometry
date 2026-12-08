@@ -1,19 +1,19 @@
 ---
-name: prometheus-doppelganger-stylometry
+name: stylometry
 description: OSS Apache-2.0 Digital Doppelganger authorial stylometry & AI-slop verifier, Prometheus 2nd/3rd-order consequence foresight tree builder, and Shoshin corporate-jargon purifier.
 ---
 
-# prometheus-doppelganger-stylometry
+# stylometry
 
 Zero-dependency Python CLI and MCP (`2026-07-28`) toolkit for stylometric authorship verification, multi-order consequence foresight trees, and corporate-jargon purification.
 
 ## CLI Usage
 
 ```bash
-prometheus-doppelganger-stylometry stylometry draft.txt --reference baseline.txt
-prometheus-doppelganger-stylometry foresight "Enforce zero-trust API tokens" --orders 3
-prometheus-doppelganger-stylometry purify draft.txt
-prometheus-doppelganger-stylometry-mcp
+stylometry stylometry draft.txt --reference baseline.txt
+stylometry foresight "Enforce zero-trust API tokens" --orders 3
+stylometry purify draft.txt
+stylometry-mcp
 ```
 
 ## Consolidated Capabilities

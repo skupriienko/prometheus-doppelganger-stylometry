@@ -1,4 +1,4 @@
-"""CLI entrypoint for prometheus-doppelganger-stylometry."""
+"""CLI entrypoint for stylometry."""
 
 from __future__ import annotations
 
@@ -14,9 +14,9 @@ from .engine import (
 
 
 def build_parser() -> argparse.ArgumentParser:
-    """Build argument parser for prometheus-doppelganger-stylometry CLI."""
+    """Build argument parser for stylometry CLI."""
     parser = argparse.ArgumentParser(
-        prog="prometheus-doppelganger-stylometry",
+        prog="stylometry",
         description=(
             "Authorial stylometry & AI-slop verifier, Prometheus consequence foresight tree "
             "builder, and Shoshin corporate-jargon purifier."

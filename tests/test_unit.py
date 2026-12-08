@@ -1,10 +1,10 @@
-"""Unit tests for prometheus-doppelganger-stylometry."""
+"""Unit tests for stylometry."""
 
 from __future__ import annotations
 
 import pytest
 
-from prometheus_doppelganger_stylometry import (
+from stylometry import (
     build_foresight_tree,
     check_license_status,
     purify_corporate_jargon,

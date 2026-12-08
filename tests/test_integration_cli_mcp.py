@@ -5,8 +5,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from prometheus_doppelganger_stylometry.cli import main as cli_main
-from prometheus_doppelganger_stylometry.mcp_server import (
+from stylometry.cli import main as cli_main
+from stylometry.mcp_server import (
     MAX_PAYLOAD_BYTES,
     MCP_PROTOCOL_VERSION,
     handle_raw_line,

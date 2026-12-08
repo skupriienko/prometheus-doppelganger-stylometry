@@ -3,9 +3,9 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "prometheus-doppelganger-stylometry"
-version = "0.1.0"
-description = "OSS Apache-2.0 Digital Doppelganger Authorial Stylometry & AI-Slop Verifier, Prometheus 2nd/3rd-Order Consequence Foresight Tree Builder, and Shoshin Corporate-Jargon Purifier."
+name = "stylometry"
+version = "0.1.1"
+description = "Detect AI-slop drift, corporate-jargon bloat, and unmodeled 2nd/3rd-order side effects before publishing: authorial stylometric fingerprinter, corporate-jargon purifier, and 3-order consequence foresight tree."
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.11"
@@ -23,14 +23,14 @@ classifiers = [
 ]
 
 [project.scripts]
-prometheus-doppelganger-stylometry = "prometheus_doppelganger_stylometry.cli:main"
-prometheus-doppelganger-stylometry-mcp = "prometheus_doppelganger_stylometry.mcp_server:main"
+stylometry = "stylometry.cli:main"
+stylometry-mcp = "stylometry.mcp_server:main"
 
 [project.urls]
 Homepage = "https://skupriienko.github.io/"
-Repository = "https://github.com/skupriienko/prometheus-doppelganger-stylometry"
+Repository = "https://github.com/skupriienko/stylometry"
 Interactive_Lab = "https://skupriienko.github.io/#ai-lab"
-Issues = "https://github.com/skupriienko/prometheus-doppelganger-stylometry/issues"
+Issues = "https://github.com/skupriienko/stylometry/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

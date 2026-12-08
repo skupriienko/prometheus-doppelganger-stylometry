@@ -1,4 +1,4 @@
-"""prometheus-doppelganger-stylometry public API."""
+"""stylometry public API."""
 
 from __future__ import annotations
 
@@ -28,3 +28,5 @@ __all__ = [
     "purify_corporate_jargon",
     "verify_author_stylometry",
 ]
+
+__version__ = "0.1.1"

@@ -1,4 +1,4 @@
-"""Typed data models for prometheus-doppelganger-stylometry."""
+"""Typed data models for stylometry."""
 
 from __future__ import annotations
 

@@ -1,63 +1,62 @@
-# Prometheus Doppelganger Stylometry
+# stylometry
 
-Authorial stylometry & AI-slop verifier, 2nd/3rd-order consequence foresight tree builder, and Shoshin corporate-jargon purifier.
+[![CI](https://github.com/skupriienko/stylometry/actions/workflows/ci.yml/badge.svg)](https://github.com/skupriienko/stylometry/actions/workflows/ci.yml) ![Version v0.1.1](https://img.shields.io/badge/version-v0.1.1-blue.svg) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB.svg) ![Zero Dependencies](https://img.shields.io/badge/dependencies-0%20runtime-2ea44f.svg) ![MCP 2026-07-28](https://img.shields.io/badge/MCP-2026--07--28-6f42c1.svg) ![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-green.svg) [![Try Live](https://img.shields.io/badge/Try%20Live-skupriienko.github.io%2F%23ai--lab-ff69b4.svg)](https://skupriienko.github.io/#ai-lab)
 
-[![CI](https://github.com/skupriienko/prometheus-doppelganger-stylometry/actions/workflows/ci.yml/badge.svg)](https://github.com/skupriienko/prometheus-doppelganger-stylometry/actions/workflows/ci.yml) [![Python 3.11+](https://img.shields.io/badge/python-3.11+-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/) [![Zero Dependencies](https://img.shields.io/badge/dependencies-0%20runtime-2ea44f.svg)](pyproject.toml) [![MCP 2026-07-28](https://img.shields.io/badge/MCP-2026--07--28-6f42c1.svg)](https://modelcontextprotocol.io/) [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE) [![Try Live](https://img.shields.io/badge/Try%20Live-skupriienko.github.io%2F%23ai--lab-ff69b4.svg)](https://skupriienko.github.io/#ai-lab)
-
-## Why It Exists & First-Principles Architecture
-
-Automated writing pipelines quickly drift away from an author's voice into generic corporate jargon, while decisions made without multi-order consequence mapping create avoidable regressions. `prometheus-doppelganger-stylometry` measures stylometric voice similarity, builds 2nd/3rd-order foresight trees, and strips hollow corporate buzzwords into plain language.
-
-| Module | Responsibility |
-| :--- | :--- |
-| `engine.py` | Authorial stylometry verifier, Prometheus foresight tree builder, and Shoshin jargon purifier |
-| `models.py` | Typed reports (`StylometryReport`, `ForesightTreeReport`, `PurifyReport`, `ConsequenceNode`, `JargonReplacement`) |
-| `cli.py` | CLI with `stylometry`, `foresight`, and `purify` subcommands |
-| `mcp_server.py` | Stdio JSON-RPC 2.0 MCP server (`2026-07-28`) |
-| `license_guard.py` | Apache-2.0 open-source license status guard |
+Detect AI-slop drift, corporate-jargon bloat, and unmodeled 2nd/3rd-order side effects before publishing: authorial stylometric fingerprinter, corporate-jargon purifier, and 3-order consequence foresight tree.
 
 ## Installation
 
 ```bash
-pip install "git+https://github.com/skupriienko/prometheus-doppelganger-stylometry.git"
+pip install -e .
 ```
 
-## CLI Quickstart
+## Quickstart
+
+Run the verified quickstart script:
 
 ```bash
-python -m prometheus_doppelganger_stylometry.cli stylometry --baseline author.txt --candidate draft.txt
-python -m prometheus_doppelganger_stylometry.cli foresight --action "Deprecate v1 API" --depth 3
-python -m prometheus_doppelganger_stylometry.cli purify --input memo.txt
+python examples/quickstart.py
+stylometry --help
 ```
-
-## Python API Quickstart
 
 ```python
-from prometheus_doppelganger_stylometry import (
-    verify_author_stylometry,
+"""Quickstart example for stylometry."""
+from stylometry import (
     build_foresight_tree,
     purify_corporate_jargon,
+    verify_author_stylometry,
 )
 
-clean = purify_corporate_jargon("We must leverage synergies to move the needle.")
-tree = build_foresight_tree("Migrate to zero-trust auth", depth=2)
+rep = verify_author_stylometry("Short clear sentences keep readers focused. Measure every claim.")
+assert rep.word_count > 0
+
+pur = purify_corporate_jargon("We will leverage synergy to circle back on deliverables.")
+assert pur.jargon_hits >= 1
+
+tree = build_foresight_tree("Remove rate limits on public API", max_order=3)
+assert tree.total_nodes > 0
+print("stylometry quickstart OK:", pur.jargon_hits, tree.total_nodes)
 ```
 
-## MCP Server Configuration
+## Technical Architecture & Specialist Reference
 
-`prometheus-doppelganger-stylometry` ships a zero-dependency stdio JSON-RPC 2.0 MCP server (`2026-07-28`) exposing: `verify_author_stylometry`, `build_foresight_tree`, `purify_corporate_jargon`, `check_license_status`.
+See [docs/spec.md](docs/spec.md) for the full specification.
 
-```json
-{
-  "mcpServers": {
-    "prometheus-doppelganger-stylometry": {
-      "command": "prometheus-doppelganger-stylometry-mcp",
-      "args": []
-    }
-  }
-}
-```
+| Component | Responsibility |
+| :--- | :--- |
+| `engine.py` | `verify_author_stylometry`, `build_foresight_tree`, `purify_corporate_jargon`. |
+| `models.py` | Typed models (`StylometryReport`, `ForesightTreeReport`, `ConsequenceNode`, `PurifyReport`, `JargonReplacement`). |
+| `cli.py` & `mcp_server.py` | CLI (`stylometry`, `foresight`, `purify`) and MCP server. |
 
-## License
+- **CLI subcommands:** `stylometry`, `foresight`, `purify`
+- **MCP server:** `stylometry-mcp` (stdio JSON-RPC 2.0)
 
-Licensed under **Apache-2.0**. See [LICENSE](LICENSE) for full terms.
+## When NOT to Use
+
+- You need forensic legal authorship attribution using neural embeddings or external corpora.
+- You want a generative LLM rewriter for creative fiction.
+- You need probabilistic Monte-Carlo risk simulation.
+
+## Maintainer
+
+Serhii Kupriienko (@skupriienko) — https://github.com/skupriienko · https://skupriienko.github.io/

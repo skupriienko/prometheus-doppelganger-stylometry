@@ -1,10 +1,10 @@
-"""Property, mutation, and fuzz tests for prometheus-doppelganger-stylometry."""
+"""Property, mutation, and fuzz tests for stylometry."""
 
 from __future__ import annotations
 
 import random
 
-from prometheus_doppelganger_stylometry import (
+from stylometry import (
     build_foresight_tree,
     purify_corporate_jargon,
     verify_author_stylometry,
