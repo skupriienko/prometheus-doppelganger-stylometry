@@ -1,10 +1,10 @@
 [build-system]
-requires = ["setuptools>=84.2.1"]
+requires = ["setuptools>=75.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "stylometry"
-version = "0.1.1"
+version = "0.1.2"
 description = "Detect AI-slop drift, corporate-jargon bloat, and unmodeled 2nd/3rd-order side effects before publishing: authorial stylometric fingerprinter, corporate-jargon purifier, and 3-order consequence foresight tree."
 readme = "README.md"
 license = "Apache-2.0"
@@ -52,3 +52,6 @@ strict = true
 python_version = "3.11"
 warn_return_any = true
 warn_unused_configs = true
+
+[tool.setuptools.package-data]
+stylometry = ["py.typed"]

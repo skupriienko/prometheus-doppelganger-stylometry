@@ -29,4 +29,4 @@ __all__ = [
     "verify_author_stylometry",
 ]
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
